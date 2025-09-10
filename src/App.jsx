@@ -11,15 +11,15 @@ function App() {
       <div className="flex justify-center items-center mt-15">
         <div className="space-x-10">
           <button
-            className="px-5 py-2 bg-blue-500"
+            className="px-5 py-2 bg-blue-500 rounded-lg"
             aria-label="Increment value"
             onClick={() => dispatch(decrement())}
           >
           Decrement
           </button>
-          <span>{count}</span>
+          <span className="text-xl">{count}</span>
           <button
-            className="px-5 py-2 bg-blue-500"
+            className="px-5 py-2 bg-blue-500 rounded-lg"
             aria-label="Decrement value"
             onClick={() => dispatch(increment())}
             >
