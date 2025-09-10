@@ -15,14 +15,14 @@ function App() {
             aria-label="Increment value"
             onClick={() => dispatch(decrement())}
           >
-          Decrement
+            Decrement
           </button>
           <span className="text-xl">{count}</span>
           <button
             className="px-5 py-2 bg-blue-500 rounded-lg"
             aria-label="Decrement value"
             onClick={() => dispatch(increment())}
-            >
+          >
             Increment
           </button>
         </div>
